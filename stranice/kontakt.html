@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Kontakt — Europa Travel</title>
+  <link rel="icon" type="image/x-icon" href="../resursi/favicon.ico">
+</head>
+
+<body bgcolor="#F6F1E7" text="#1F3A2E" link="#2E7D32" vlink="#2E7D32" alink="#E67E22">
+<center>
+  <a href="../index.html"><img src="../slike/logo.png" alt="Logo Europa Travel" width="220"></a>
+  <nav><p><a href="../index.html">Početna</a> | <a href="o-nama.html">O nama</a> | <a href="usluge.html">Ponuda</a> | <a href="galerija.html">Galerija</a> | <a href="kontakt.html">Kontakt</a></p></nav>
+  <hr>
+
+  <h1>Kontakt</h1>
+  <p>Popunite obrazac za upit i rezervacije. Polja obeležena zvezdicom (*) su obavezna.</p>
+
+  <form action="mailto:rezervacije@europatravel.rs" method="post" enctype="text/plain">
+    <table border="0" cellpadding="6">
+      <tr>
+        <td><label for="ime">Ime i prezime *</label></td>
+        <td><input type="text" id="ime" name="Ime i prezime" placeholder="Vaše ime" required maxlength="60"></td>
+      </tr>
+      <tr>
+        <td><label for="email">Email *</label></td>
+        <td><input type="email" id="email" name="Email" placeholder="vas@email.com" required></td>
+      </tr>
+      <tr>
+        <td><label for="telefon">Telefon</label></td>
+        <td><input type="tel" id="telefon" name="Telefon" placeholder="+381 60 123 4567" pattern="\+?[0-9\s\-]{7,}"></td>
+      </tr>
+      <tr>
+        <td><label for="datum">Datum</label></td>
+        <td><input type="date" id="datum" name="Datum"></td>
+      </tr>
+      <tr>
+        <td><label for="vreme">Vreme</label></td>
+        <td><input type="time" id="vreme" name="Vreme"></td>
+      </tr>
+      <tr>
+        <td><label for="budzet">Budžet (EUR)</label></td>
+        <td><input type="number" id="budzet" name="Budzet" min="0" max="100000" step="100"></td>
+      </tr>
+      <tr>
+        <td>Tip putovanja</td>
+        <td>
+          <input type="radio" id="city" name="Tip putovanja" value="City Break"> <label for="city">City Break</label>
+          <input type="radio" id="summer" name="Tip putovanja" value="Letovanje"> <label for="summer">Letovanje</label>
+          <input type="radio" id="winter" name="Tip putovanja" value="Zimovanje"> <label for="winter">Zimovanje</label>
+        </td>
+      </tr>
+      <tr>
+        <td>Usluge</td>
+        <td>
+          <input type="checkbox" id="transfer" name="Usluge_Transfer" value="Transfer"> <label for="transfer">Transfer</label>
+          <input type="checkbox" id="osiguranje" name="Usluge_Osiguranje" value="Osiguranje"> <label for="osiguranje">Putno osiguranje</label>
+          <input type="checkbox" id="viza" name="Usluge_Viza" value="Viza"> <label for="viza">Pomoć pri vizi</label>
+        </td>
+      </tr>
+      <tr>
+        <td><label for="url">Link do smeštaja (ako imate)</label></td>
+        <td><input type="url" id="url" name="URL" placeholder="https://primer.com"></td>
+      </tr>
+      <tr>
+        <td><label for="poruka">Poruka *</label></td>
+        <td><textarea id="poruka" name="Poruka" rows="6" cols="40" required placeholder="Kratko opišite željeno putovanje..."></textarea></td>
+      </tr>
+    </table>
+
+    <p>
+      <button type="submit">Pošalji</button>
+      <button type="reset">Obriši</button>
+    </p>
+  </form>
+
+  <p>Alternativno, pišite na <a href="mailto:rezervacije@europatravel.rs">rezervacije@europatravel.rs</a> ili posetite <a href="https://visiteurope.com" target="_blank" rel="noopener">VisitEurope</a>.</p>
+
+  <hr>
+  <p>&copy; 2025 Europa Travel</p>
+</center>
+</body>
+</html>
